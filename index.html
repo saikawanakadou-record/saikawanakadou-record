@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>犀川中堂</title>
+    <style>
+body {
+    font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+    margin: 0;
+    padding: 0;
+    background-color: #d8d0bd;
+
+    background-image:
+        radial-gradient(rgba(80,60,40,0.08) 1px, transparent 1px);
+    background-size: 8px 8px;
+
+    color: #222;
+}
+
+header {
+    background-color: #2b2b2b;
+    color: white;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 36px;
+    letter-spacing: 8px;
+}
+
+header p {
+    font-size: 16px;
+    color: #ccc;
+}
+
+nav {
+    background-color: #d8d5cc;
+    border-bottom: 1px solid #aaa;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+}
+
+nav ul {
+    list-style: none;
+    padding: 15px;
+    text-align: center;
+}
+
+nav li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+nav a {
+    color: #333;
+    text-decoration: none;
+}
+
+.container {
+    width: 75%;
+    margin: 40px auto;
+    padding: 40px;
+    background-color: #f7f0df;
+    box-shadow: 0 0 10px rgba(0,0,0,0.15);
+}
+.record {
+    border: 1px solid #8b8175;
+    padding: 25px;
+    margin: 25px 0;
+    background-color: #e8dfc8;
+    color: #3b3328;
+    box-shadow: 3px 3px 8px rgba(0,0,0,0.2);
+    position: relative;
+}
+h2 {
+    border-bottom: 1px solid #777;
+    padding-bottom: 10px;
+}
+.record h3 {
+    border-bottom: 1px solid #8b8175;
+    padding-bottom: 10px;
+    letter-spacing: 3px;
+}
+.record h4 {
+    margin: 0 0 12px 0;
+    padding-bottom: 8px;
+    font-size: 14px;
+    letter-spacing: 2px;
+    color: #2f2922;
+    border-bottom: 1px solid #8b8175;
+    font-weight: normal;
+}
+.contact-button {
+    display: inline-block;
+    padding: 12px 25px;
+    margin-top: 20px;
+    background-color: #2b2b2b;
+    color: white;
+    text-decoration: none;
+    border: 1px solid #555;
+}
+.contact-button:hover {
+    background-color: #555;
+}
+.top-button {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+
+    width: 55px;
+    height: 55px;
+
+    background-color: #2b2b2b;
+    color: white;
+
+    border: 1px solid #555;
+    border-radius: 50%;
+
+    text-decoration: none;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 12px;
+    letter-spacing: 1px;
+
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+}
+
+.top-button:hover {
+    background-color: #555;
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #2b2b2b;
+    color: #ddd;
+}
+.case-file {
+    border: 1px solid #8b8175;
+    padding: 30px;
+    margin: 30px 0;
+    background-color: #eee5cf;
+    color: #3b3328;
+    box-shadow: 3px 3px 8px rgba(0,0,0,0.2);
+    position: relative;
+}
+
+.case-file h3 {
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #8b8175;
+    letter-spacing: 3px;
+}
+
+.case-info {
+    background-color: rgba(255,255,255,0.3);
+    padding: 15px;
+    margin-top: 20px;
+    border-left: 3px solid #8b8175;
+}
+
+.case-info p {
+    margin: 8px 0;
+    font-size: 14px;
+}
+    </style>
+</head>
+<body>
+    <header>
+        <h1>犀川中堂研究記録</h1>
+        <p>Saikawa Nakado Archive</p>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#home">TOP</a></li>
+            <li><a href="#about">PERSON FILE</a></li>
+            <li><a href="#services">CASE ARCHIVE</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+        </ul>
+    </nav>
+    <div class="container">
+        <section id="home">
+            <h2>TOP</h2>
+            <p>犀川中堂の事件ファイルです。私、櫻木がみなさんに事件の概要について知っていただくために運営しています。ときには理解の及ばないものも、私が分かりやすくまとめてまいります。</p>
+        </section>
+        <section id="about">
+    <h2>PERSON FILE</h2>
+    <p>
+    主要人物のプロフィールおよび関係性を整理しています。
+    </p>
+    <div class="record">
+    <h3>犀川創平</h3>
+    <h4>
+    <p>神南大学准教授</P>
+    <p>専攻：建築工学</p>
+    <p>神南大学で建築工学を専門とする准教授。
+論理的思考力に優れ、物事を常に客観的な視点から分析する人物。
+一見すると冷静で人との距離を置いているように見えるが、事件に向き合う姿勢は極めて真摯である。
+複雑に絡み合った情報から本質を見抜く能力を持ち、数々の事件解決に関わっている。
+</p>
+<p>
+櫻木メモ：
+先生の考え方は、私には時々理解が追いつかない。
+でも、最後には必ず納得させられる答えにたどり着いている。
+<p/>
+    </h4>
+    </div>
+    <div class="record">
+    <h3>中堂系</h3>
+    <h4>
+    <p>神南大学准教授</p>
+    <p>専攻：法医学</p>
+    <p>医学的知識と豊富な経験から、事件に残された証拠や身体的情報を分析する。
+犀川とは異なる視点から事件を見る存在であり、時には対立する意見を出しながらも、
+真実へ近づくために重要な役割を果たしている。
+鋭い観察力を持ち、表面的な情報だけでは見えない事実を追求する人物。
+</p>
+<p>
+櫻木メモ：
+中堂先生は怖いと思われることも多い。
+でも、本当に見ているものは誰よりも人間なのかもしれない。
+</p>
+    </h4>
+    </div>
+    <div class="record">
+    <h3>櫻木マリエ</h3>
+    <h4>
+    <p>神南大学経営学部経営学科３年</p>
+    <p>専攻：経営学、会計学</p>
+    <p>本記録の作成者。
+犀川、中堂と関わる中で遭遇した事件や出来事を、自身の視点から整理・記録している。
+専門分野は経営学および会計学であり、二人とは異なる視点から物事を見ることができる。
+卓越した推理能力を持つわけではないが、人との関わりや出来事の細かな変化を記録することで、
+事件の背景を残していく。
+本サイト「犀川中堂研究記録」は、櫻木によって作成された個人的な記録資料である。
+<p/>
+<p>
+櫻木メモ：
+私は二人のように答えを導き出すことはできない。
+でも、見たこと、感じたことを残すことはできると思っている。
+</p>
+    </h4>
+    </div>
+</ul>
+            </p>
+        </section>
+        <section id="services">
+            <h2>CASE ARCHIVE</h2>
+            <p>既に解決した事件の概要です。
+気になる事件から読んでいただいて結構です。
+時系列順で並んでいないのでご了承ください。</p>
+<div class="case-file">
+<h3>CASE FILE 01　まごごろ密室殺人事件</h3>
+<p>介護付き有料老人ホーム「まごころ」で発生した、施設長殺害事件。
+被害者は65歳の男性施設長。 発見された場所は、自身の執務室である施設長室だった。
+発見時、部屋の扉には鍵がかかっており、外部から侵入した形跡も確認できなかったことから、
+当初は密室状態での事件として捜査が開始された。
+しかし、現場の状況を確認した犀川と中堂は、早い段階から施設長室に残された違和感を指摘する。
+<p>「本当に、この部屋は密室だったのか」<p/>
+建物の構造、過去の用途、そして現在の施設に残された痕跡。
+一見すると何の変哲もない老人ホームには、かつて病院として使用されていた時代の記憶が残されていた。
+建築構造から事件を読み解く犀川創平。 遺体から真実を探る中堂系。
+ そして、二人の視点を記録し、人と人をつなぐ櫻木マリエ。
+三人が向き合ったのは、単純な殺人事件ではなく、一つの建物と、
+そこに関わった人々の想いが絡み合った事件だった。</p>
+<p>いつものこと</p>
+<div class="case-info">
+<p>＜事件情報＞</p>
+<p>発生場所：介護付き有料老人ホーム「まごころ」</p>
+<p>被害者：施設長（65歳・男性）</p>
+<p>死因：頭部打撲による外傷</p>
+<p>状況：施錠された施設長室内で発見</p>
+<p>特記事項：旧病院施設を改装した建物</p>
+</div>
+<div class="case-file">
+<h3>CASE FILE02　</h3>
+<p>
+</div>       
+
+
+ </section>
+        <section id="contact">
+            <h2>CONTACT</h2>
+            <p>この記録は、私が関わった事件について、後から振り返るために整理したものです。
+基本はpixivで活動しています。pixivではコメントを閉鎖しているので感想はこのフォームでいただけると励みになります。
+pixivではハートを押していただけると幸いです。</p>
+<p>
+<a href="https://www.pixiv.net/novel/series/15319245" class="contact-button">
+pixivで読む
+</a></p>
+<p>
+ご意見や感想がありましたら、下記フォームよりお送りください。</p>
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSfQgBLgNTchJCxXQF_KsyqYr8xT83L4p7R7FQJ4885hslIctg/viewform?usp=publish-editor" class="contact-button">
+感想を送る
+</a>
+        </section>
+            </div>
+                </div>
+
+    <a href="#home" class="top-button">
+        TOP
+    </a>
+
+    <footer>
+    <footer>
+        <p>犀川中堂研究記録</p>
+    </footer>
+</body>
+</html>
+
+
+
